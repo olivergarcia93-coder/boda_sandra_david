@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6f0e8">
+  <meta name="description" content="Invitación de boda de Sandra y David · 10 de octubre de 2026">
+  <title>Sandra & David · 10.10.2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,ital,wght@6..96,400;6..96,500;6..96,600;6..96,700;6..96,400&family=Italianno&family=Manrope:wght@300;400;500;600&display=swap');
+    :root{--paper:#f8f4ee;--ink:#24362c;--wine:#743b43;--sage:#728779;--gold:#b58b42;--white:#fffdf9;--line:rgba(36,54,44,.16)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.26;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.10'/%3E%3C/svg%3E")}
+    .hero{min-height:100svh;display:grid;place-items:start center;position:relative;padding:10svh 24px 64px;text-align:center;isolation:isolate;color:white;background-image:linear-gradient(180deg,rgba(14,24,18,.68) 0%,rgba(14,24,18,.18) 38%,rgba(14,24,18,.08) 60%,rgba(14,24,18,.68) 100%),url('assets/fotos-web/05-actualidad.jpg');background-size:cover;background-position:center 44%}
+    .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 18%,transparent 0 24%,rgba(13,23,17,.14) 62%,rgba(13,23,17,.36));z-index:-1}
+    .hero::after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,247,226,.72);border-radius:210px 210px 20px 20px;z-index:-1}
+    .hero-content{width:min(820px,100%);text-shadow:0 2px 20px rgba(0,0,0,.45)}
+    .botanical{position:absolute;width:280px;height:340px;opacity:.82;z-index:-1}
+    .botanical::before,.botanical::after{content:"";position:absolute;border-radius:100% 0 100% 0;background:linear-gradient(145deg,#91a092,#496555);box-shadow:52px 58px 0 -8px #758c7a,105px 116px 0 -14px #a7b0a1,35px 150px 0 -18px #59715f,135px 205px 0 -15px #849685,55px 240px 0 -12px #4f6959}
+    .botanical::before{width:72px;height:38px;transform:rotate(-28deg)}
+    .botanical::after{width:58px;height:32px;left:30px;top:84px;transform:scaleX(-1) rotate(-22deg)}
+    .botanical.left{left:-56px;top:5%;transform:rotate(12deg)}
+    .botanical.right{right:-84px;bottom:0;transform:rotate(192deg)}
+    .eyebrow{font-size:.68rem;letter-spacing:.38em;text-transform:uppercase;color:#f3e5c5;font-weight:600}
+    h1{font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(3.4rem,14vw,7.4rem);line-height:.82;margin:27px 0 24px;color:white;letter-spacing:-.045em}
+    .amp{display:block;font-family:'Bodoni Moda',serif;font-style:italic;font-size:.43em;color:#ead29c;line-height:.8;letter-spacing:0}
+    .date{font-family:'Bodoni Moda',serif;font-size:clamp(1.25rem,5vw,1.9rem);letter-spacing:.24em;color:white}
+    .welcome{font-family:'Bodoni Moda',serif;font-size:1.16rem;font-style:italic;margin:22px auto 28px;max-width:460px;color:#fff}
+    .scroll{display:inline-flex;flex-direction:column;align-items:center;gap:8px;color:white;text-decoration:none;font-size:.64rem;letter-spacing:.18em;text-transform:uppercase}
+    .scroll span{width:1px;height:30px;background:#ead29c;animation:pulse 1.8s infinite}
+    section{padding:88px 22px;position:relative}
+    .wrap{width:min(950px,100%);margin:auto}
+    .section-title{text-align:center;margin:0 0 42px;font-family:'Bodoni Moda',serif;font-weight:500;font-size:clamp(2.7rem,10vw,4.5rem);line-height:.95}
+    .section-kicker{text-align:center;color:var(--wine);text-transform:uppercase;letter-spacing:.24em;font-size:.7rem;margin-bottom:14px}
+    .countdown{background:var(--ink);color:var(--white);text-align:center;overflow:hidden}
+    .count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:640px;margin:auto}
+    .count strong{display:block;font:500 clamp(2rem,10vw,4.8rem)/1 'Bodoni Moda',serif;color:#e3c98f}
+    .count small{text-transform:uppercase;letter-spacing:.12em;font-size:.62rem;opacity:.74}
+    .story{background:var(--white);overflow:hidden}
+    .story-grid{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(320px,1.2fr);gap:clamp(34px,7vw,90px);align-items:center}
+    .story-photo{position:relative;max-width:470px;margin:auto;padding:13px;background:#fff;border:1px solid rgba(181,139,66,.28);box-shadow:0 24px 70px rgba(52,43,35,.13);transform:rotate(-1.5deg)}
+    .story-photo::before{content:"15 años";position:absolute;right:-24px;top:-20px;background:var(--wine);color:white;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;font:500 1.2rem 'Bodoni Moda',serif;transform:rotate(8deg);z-index:2}
+    .story-photo img{width:100%;height:min(65vh,640px);display:block;object-fit:cover;object-position:center}
+    .story-copy h2{font:500 clamp(3rem,8vw,5.2rem)/.92 'Bodoni Moda',serif;margin:0 0 28px;color:var(--wine)}
+    .story-copy p{font-family:'Bodoni Moda',serif;font-size:clamp(1.15rem,2.2vw,1.38rem);line-height:1.65;margin:0 0 16px;color:#3f4b43}
+    .story-copy .opening{font-size:clamp(1.45rem,3vw,1.9rem);color:var(--ink)}
+    .story-copy .ending{border-left:2px solid var(--gold);padding-left:20px;margin-top:28px;font-style:italic}
+    .events{background:#efe5dc}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card{background:rgba(255,253,249,.8);border:1px solid rgba(181,139,66,.26);padding:40px 24px;text-align:center;border-radius:160px 160px 20px 20px;box-shadow:0 18px 50px rgba(52,43,35,.08)}
+    .icon{font-size:2rem;margin-bottom:16px}
+    .card h3{font:600 2rem/1 'Bodoni Moda',serif;margin:0 0 18px;color:var(--wine)}
+    .time{font:500 2.4rem/1 'Bodoni Moda',serif;margin:0 0 14px}
+    .place{min-height:48px;margin-bottom:24px;line-height:1.6}
+    .btn{appearance:none;border:1px solid var(--ink);background:transparent;color:var(--ink);padding:13px 19px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .68rem Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.25s}
+    .btn:hover{background:var(--ink);color:white;transform:translateY(-2px)}
+    .btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+    .btn.gold:hover{background:#96712f}
+    .details{background:var(--white)}
+    .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .detail{border-top:1px solid var(--line);padding:28px 10px;text-align:center}
+    .detail h3{font:600 1.8rem 'Bodoni Moda',serif;margin:8px 0 10px}
+    .detail p{margin:0;line-height:1.7;color:#526057}
+    .gallery{background:#e8ded4;overflow:hidden}
+    .photo-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;grid-template-rows:280px 250px;gap:12px}
+    .photo{position:relative;border:0;padding:0;overflow:hidden;cursor:zoom-in;background:#d9cec3;border-radius:4px}
+    .photo:first-child{grid-row:1/3}.photo:last-child{grid-column:2/4}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s ease,filter .7s ease}
+    .photo:hover img{transform:scale(1.045);filter:saturate(1.08)}
+    .photo::after{content:"Ver foto";position:absolute;inset:auto 12px 12px auto;background:rgba(255,253,249,.88);color:var(--ink);padding:7px 10px;border-radius:99px;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;opacity:0;transition:.3s}
+    .photo:hover::after{opacity:1}
+    .rsvp{background:linear-gradient(150deg,#724049,#512c33);color:white}
+    .rsvp .section-kicker{color:#e4c789}.rsvp .section-title{color:white}
+    form{max-width:650px;margin:auto;display:grid;gap:15px}
+    label{font-size:.69rem;letter-spacing:.1em;text-transform:uppercase;color:#f0dedc}
+    input,select,textarea{width:100%;margin-top:7px;border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.08);color:white;border-radius:12px;padding:14px 15px;font:inherit;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:#e3c98f;background:rgba(255,255,255,.13)}
+    select option{color:#222} textarea{min-height:90px;resize:vertical}
+    .form-grid{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+    .rsvp .btn{width:100%;margin-top:5px;padding:16px;border-color:#e3c98f;background:#e3c98f;color:#3c2529}
+    footer{text-align:center;padding:58px 20px 42px;background:#f3ece3}
+    footer .names{font:500 2.7rem 'Bodoni Moda',serif;margin-bottom:10px;letter-spacing:-.04em}
+    footer p{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#68756c}
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+    .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:#23362c;color:#fff;padding:12px 18px;border-radius:99px;z-index:20;font-size:.82rem;transition:.35s}.toast.show{transform:translate(-50%,0)}
+    .music-button{position:fixed;right:18px;bottom:18px;z-index:18;width:58px;height:58px;border:0;border-radius:50%;background:var(--wine);color:#fff;box-shadow:0 9px 28px rgba(46,31,33,.3);cursor:pointer;font-size:1.35rem;display:grid;place-items:center;animation:musicPulse 2.4s infinite}
+    .music-button span{position:absolute;right:52px;white-space:nowrap;background:var(--white);color:var(--ink);font:600 .62rem Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 11px;border-radius:99px;box-shadow:0 6px 22px rgba(46,31,33,.14)}
+    .music-button b{font-weight:400;font-size:1.15rem;line-height:1}.music-button[aria-pressed="true"]{animation:none;background:var(--ink)}
+    .invitation-gate{position:fixed;inset:0;z-index:100;background:#fff;transition:opacity .8s ease,visibility .8s ease;overflow:hidden;perspective:1400px;color:#161616}
+    .invitation-gate.hidden{opacity:0;visibility:hidden;pointer-events:none}
+    .cover-names{position:absolute;z-index:2;top:9svh;left:0;right:0;text-align:center;color:#8bb3a5;font:400 clamp(5rem,18vw,8.2rem)/.72 Italianno,cursive;transition:transform .75s ease,opacity .55s ease}
+    .cover-names span{display:block}
+    .reference-envelope{position:absolute;z-index:3;left:0;right:0;top:35svh;height:44svh;min-height:330px;filter:drop-shadow(0 -5px 8px rgba(0,0,0,.10));transition:transform .85s cubic-bezier(.2,.8,.2,1),opacity .6s ease;transform-style:preserve-3d}
+    .reference-envelope::before,.reference-envelope::after{content:"";position:absolute;inset:0;background:#fff;z-index:3}
+    .reference-envelope::before{clip-path:polygon(0 0,50% 55%,0 100%);box-shadow:inset -2px 1px 5px rgba(0,0,0,.09)}
+    .reference-envelope::after{clip-path:polygon(100% 0,50% 55%,100% 100%);box-shadow:inset 2px 1px 5px rgba(0,0,0,.09)}
+    .envelope-bottom{position:absolute;inset:0;z-index:4;background:#fff;clip-path:polygon(0 100%,50% 54%,100% 100%);filter:drop-shadow(0 -1px 1px rgba(0,0,0,.08))}
+    .envelope-flap{position:absolute;left:0;right:0;top:-1px;height:62%;z-index:5;background:#fff;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;transition:transform .68s cubic-bezier(.25,.72,.2,1),z-index .1s .32s;backface-visibility:hidden;filter:drop-shadow(0 4px 4px rgba(0,0,0,.11))}
+    .wax-seal{position:absolute;z-index:7;left:50%;top:55%;transform:translate(-50%,-50%);width:112px;height:112px;border-radius:50%;border:0;cursor:pointer;color:#6e501d;background:radial-gradient(circle at 34% 28%,#f1d99a 0 7%,#c89c45 31%,#9b6e2b 72%,#754b19 100%);box-shadow:0 6px 13px rgba(54,35,13,.30),inset 0 0 0 7px rgba(255,235,170,.25),inset 0 0 0 10px rgba(90,57,19,.17);transition:transform .3s,opacity .3s}
+    .wax-seal::before{content:"";position:absolute;left:50%;top:50%;width:3px;height:42px;background:#6e501d;border-radius:3px;transform:translate(-50%,-48%) rotate(-4deg);opacity:.82}
+    .wax-seal::after{content:"❧";position:absolute;left:50%;top:49%;font-size:2.7rem;line-height:1;transform:translate(-50%,-50%);opacity:.85}.wax-seal:hover{transform:translate(-50%,-50%) scale(1.05)}
+    .gate-instruction{position:absolute;z-index:8;left:0;right:0;bottom:8svh;text-align:center;font:400 clamp(1.25rem,4.5vw,1.9rem)/1.5 'Bodoni Moda',serif;color:#151515}
+    .gate-instruction strong{display:block;font-size:1.05em;font-weight:500;text-transform:uppercase;letter-spacing:.03em}
+    .invitation-gate.opening .envelope-flap{transform:rotateX(178deg);z-index:1}
+    .invitation-gate.opening .wax-seal{opacity:0;transform:translate(-50%,-75%) scale(.72)}
+    .invitation-gate.opening .reference-envelope{transform:translateY(22svh) scale(1.06);opacity:0}
+    .invitation-gate.opening .cover-names{transform:translateY(-7svh);opacity:0}
+    .invitation-gate.opening .gate-instruction{opacity:0;transition:opacity .3s}
+    .cover-reference-button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#fdfbf8;cursor:pointer;display:grid;place-items:center;transition:transform .85s cubic-bezier(.2,.8,.2,1),opacity .65s ease;overflow:hidden}
+    .cover-art{position:relative;width:100%;height:100%;background:#fff}
+    .cover-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+    .invitation-gate.opening .cover-reference-button{transform:translateY(-3svh) scale(1.035);opacity:0}
+    .lightbox{position:fixed;inset:0;background:rgba(15,19,16,.94);z-index:30;display:grid;place-items:center;padding:26px;opacity:0;pointer-events:none;transition:.3s}
+    .lightbox.open{opacity:1;pointer-events:auto}.lightbox img{max-width:min(100%,1000px);max-height:88vh;object-fit:contain;box-shadow:0 20px 70px #000}.lightbox-close{position:absolute;right:18px;top:16px;border:0;background:transparent;color:white;font-size:2.2rem;cursor:pointer}
+    @keyframes pulse{0%,100%{transform:scaleY(.35);transform-origin:top;opacity:.4}50%{transform:scaleY(1);opacity:1}}
+    @keyframes musicPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+    @media(max-width:720px){.story-grid{grid-template-columns:1fr}.story-photo{max-width:360px}.story-photo img{height:520px}.photo-grid{grid-template-columns:1fr 1fr;grid-template-rows:300px 210px 240px}.photo:first-child{grid-row:auto;grid-column:1/3}.photo:last-child{grid-column:1/3}.story-copy{text-align:left}}
+    @media(max-width:620px){.cards,.detail-grid{grid-template-columns:1fr}.card{border-radius:120px 120px 18px 18px}.form-grid{grid-template-columns:1fr}.count-grid{gap:3px}.count strong{font-size:2.4rem}.hero::after{inset:11px}.botanical{opacity:.55}.music-button span{display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.scroll span{animation:none}}
+  </style>
+</head>
+<body>
+  <div class="invitation-gate" id="invitation-gate">
+    <button class="cover-reference-button" id="open-invitation" type="button" aria-label="Abrir la invitación de Sandra y David">
+      <span class="cover-art">
+        <img src="assets/portada/sobre-sandra-david-web.jpg" alt="Sobre de boda de Sandra y David con sello dorado" fetchpriority="high" decoding="async">
+      </span>
+    </button>
+  </div>
+  <header class="hero">
+    <div class="botanical left" aria-hidden="true"></div><div class="botanical right" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="eyebrow">Nos casamos</div>
+      <h1>Sandra <span class="amp">&</span> David</h1>
+      <div class="date">10 · 10 · 2026</div>
+      <p class="welcome" id="welcome">Nos encantará compartir este día contigo</p>
+      <a class="scroll" href="#cuenta">Descubre la invitación<span></span></a>
+    </div>
+  </header>
+
+  <section class="countdown" id="cuenta">
+    <div class="wrap reveal">
+      <div class="section-kicker">Cada vez queda menos</div>
+      <h2 class="section-title">La cuenta atrás</h2>
+      <div class="count-grid" aria-label="Cuenta atrás para la boda">
+        <div class="count"><strong id="days">00</strong><small>Días</small></div>
+        <div class="count"><strong id="hours">00</strong><small>Horas</small></div>
+        <div class="count"><strong id="mins">00</strong><small>Minutos</small></div>
+        <div class="count"><strong id="secs">00</strong><small>Segundos</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="historia">
+    <div class="wrap story-grid">
+      <figure class="story-photo reveal">
+        <img src="assets/fotos-web/03-comienzos.jpg" alt="Sandra y David en los primeros años de su historia">
+      </figure>
+      <div class="story-copy reveal">
+        <div class="section-kicker" style="text-align:left">Cómo empezó todo</div>
+        <h2>Nuestra historia</h2>
+        <p class="opening"><strong>Nuestra historia comenzó hace 15 años.</strong></p>
+        <p>Todo empezó una noche en la discoteca de invierno, cuando Cris nos presentó. Durante meses estuvimos conociéndonos y hablando por Tuenti, hasta que en septiembre decidimos quedar por primera vez. Un mes después, en octubre, comenzó nuestra historia.</p>
+        <p>En estos quince años hemos compartido innumerables momentos felices, hemos superado juntos cada reto, nos hemos mudado dos veces y, hace tres años, llegó la mayor revolución de nuestras vidas: nuestro hijo, <strong>Álvaro</strong>, que ha llenado nuestro camino de amor, ilusión y felicidad.</p>
+        <p>Ahora queremos dar un paso más y decir <strong>«sí, quiero»</strong>, con la ilusión de que sea para siempre.</p>
+        <p class="ending">Nos haría muchísima ilusión que formarais parte de este día tan especial y celebrar juntos el comienzo de esta nueva etapa de nuestras vidas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="events" id="agenda">
+    <div class="wrap">
+      <div class="section-kicker reveal">Dónde y cuándo</div>
+      <h2 class="section-title reveal">Acompáñanos</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">♧</div><h3>Ceremonia</h3><p class="time">12:30 h</p>
+          <p class="place">Parroquia de San Ildefonso<br>Brazatortas</p>
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Parroquia+de+San+Ildefonso+Calle+Real+55+Brazatortas">Ver ubicación</a>
+        </article>
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">❧</div><h3>Celebración</h3><p class="time">14:00 h <small>aprox.</small></p>
+          <p class="place">Finca Villa Mercedes<br>Argamasilla de Calatrava</p>
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Finca+Villa+Mercedes+Carretera+Villamayor+Argamasilla+de+Calatrava+Ciudad+Real">Ver ubicación</a>
+        </article>
+      </div>
+      <p style="text-align:center;margin-top:28px"><button class="btn gold" id="calendar" type="button">Añadir al calendario</button></p>
+    </div>
+  </section>
+
+  <section class="details">
+    <div class="wrap">
+      <div class="section-kicker reveal">Un detalle importante</div><h2 class="section-title reveal">Ven a disfrutar</h2>
+      <div class="detail-grid">
+        <div class="detail reveal"><div class="icon">♢</div><h3>Código de vestimenta</h3><p>Ven como te sientas más cómodo.<br><strong>El blanco queda reservado para la novia.</strong></p></div>
+        <div class="detail reveal"><div class="icon">♡</div><h3>Lo más importante</h3><p>Vuestras ganas de celebrar, brindar y compartir con nosotros un día inolvidable.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="fotos">
+    <div class="wrap">
+      <div class="section-kicker reveal">Quince años, miles de recuerdos</div>
+      <h2 class="section-title reveal">Pedacitos de nosotros</h2>
+      <div class="photo-grid reveal">
+        <button class="photo" type="button" aria-label="Ampliar foto de Sandra y David"><img loading="lazy" src="assets/fotos-web/05-actualidad.jpg" alt="Sandra y David juntos en un jardín"></button>
+        <button class="photo" type="button" aria-label="Ampliar foto de Sandra y David"><img loading="lazy" src="assets/fotos-web/04-viaje.jpg" alt="Sandra y David durante un viaje junto al mar"></button>
+        <button class="photo" type="button" aria-label="Ampliar foto de Sandra y David"><img loading="lazy" src="assets/fotos-web/02-juntos.jpg" alt="Sandra y David celebrando juntos"></button>
+        <button class="photo" type="button" aria-label="Ampliar foto de Sandra y David"><img loading="lazy" src="assets/fotos-web/01-selfie-boda.jpg" alt="Sandra y David sonriendo juntos"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="rsvp" id="confirmar">
+    <div class="wrap reveal">
+      <div class="section-kicker">¿Contamos contigo?</div><h2 class="section-title">Confirma tu asistencia</h2>
+      <form id="rsvp-form">
+        <label>Nombre y apellidos<input id="name" required autocomplete="name" placeholder="Escribe tu nombre"></label>
+        <div class="form-grid">
+          <label>Asistencia<select id="attendance" required><option value="">Selecciona</option><option value="Sí, allí estaré">Sí, allí estaré</option><option value="No podré asistir">No podré asistir</option></select></label>
+          <label>N.º de personas<input id="guests" type="number" min="1" max="10" value="1"></label>
+        </div>
+        <label>¿Utilizaréis el autobús?<select id="bus" required><option value="">Selecciona una opción</option><option value="Sí, utilizaremos el autobús">Sí, utilizaremos el autobús</option><option value="No utilizaremos el autobús">No utilizaremos el autobús</option><option value="Aún no lo sabemos">Aún no lo sabemos</option></select></label>
+        <label>Alergias o necesidades alimentarias<textarea id="food" placeholder="Opcional"></textarea></label>
+        <label>Mensaje para los novios<textarea id="message" placeholder="Opcional"></textarea></label>
+        <button class="btn" type="submit">Enviar confirmación por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer><div class="names">Sandra & David</div><p>10 de octubre de 2026 · Brazatortas</p></footer>
+  <button class="music-button" id="music-button" type="button" aria-label="Pausar o reanudar nuestra canción" aria-pressed="false"><span>Nuestra canción</span><b id="music-icon">♫</b></button>
+  <audio id="background-music" preload="none" loop src="assets/musica/te-juro-antonio-orozco.mp3"></audio>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button class="lightbox-close" type="button" aria-label="Cerrar">×</button><img id="lightbox-image" alt="Sandra y David"></div>
+  <div class="toast" id="toast" role="status">Preparando tu confirmación…</div>
+  <script>
+    let openingInvitation=false;
+    const wedding = new Date('2026-10-10T12:30:00+02:00');
+    const $ = id => document.getElementById(id);
+    const song=$('background-music');
+    document.body.style.overflow='hidden';
+    function countdown(){const d=Math.max(0,wedding-new Date()),x=Math.floor(d/1000);$('days').textContent=String(Math.floor(x/86400)).padStart(2,'0');$('hours').textContent=String(Math.floor(x%86400/3600)).padStart(2,'0');$('mins').textContent=String(Math.floor(x%3600/60)).padStart(2,'0');$('secs').textContent=String(x%60).padStart(2,'0')}
+    countdown();setInterval(countdown,1000);
+    const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.14});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
+    const guest=new URLSearchParams(location.search).get('invitado');if(guest){$('welcome').textContent=`${guest}, nos encantará compartir este día contigo`;$('name').value=guest}
+    $('rsvp-form').addEventListener('submit',e=>{e.preventDefault();const n=$('name').value.trim(),a=$('attendance').value,g=$('guests').value,bus=$('bus').value,f=$('food').value.trim()||'Ninguna',m=$('message').value.trim();const text=`Hola Sandra y David, soy ${n}.\n\nConfirmación: ${a}.\nNúmero de personas: ${g}.\nAutobús: ${bus}.\nAlergias o necesidades alimentarias: ${f}.${m?`\n\nMensaje: ${m}`:''}`;$('toast').classList.add('show');setTimeout(()=>{location.href=`https://wa.me/34665590695?text=${encodeURIComponent(text)}`;$('toast').classList.remove('show')},450)});
+    document.querySelector('#calendar').addEventListener('click',()=>{const ics=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Sandra y David//Boda//ES\r\nBEGIN:VEVENT\r\nUID:sandra-david-10102026\r\nDTSTAMP:20260713T120000Z\r\nDTSTART:20261010T103000Z\r\nDTEND:20261010T220000Z\r\nSUMMARY:Boda de Sandra y David\r\nLOCATION:Parroquia de San Ildefonso, Brazatortas\r\nDESCRIPTION:Ceremonia a las 12:30 h. Celebración en Villa Mercedes a las 14:00 h aprox.\r\nEND:VEVENT\r\nEND:VCALENDAR`;const b=new Blob([ics],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='boda-sandra-david.ics';a.click();URL.revokeObjectURL(a.href)});
+    const openInvitation=()=>{if(openingInvitation)return;openingInvitation=true;song.currentTime=0;const playing=song.play();if(playing)playing.then(()=>{$('music-icon').textContent='❚❚';$('music-button').setAttribute('aria-pressed','true')}).catch(()=>{$('music-icon').textContent='♫'});$('invitation-gate').classList.add('opening');setTimeout(()=>{$('invitation-gate').classList.add('hidden');document.body.style.overflow=''},1050)};
+    $('open-invitation').addEventListener('click',openInvitation);
+    let coverStartY=0;$('invitation-gate').addEventListener('pointerdown',e=>{coverStartY=e.clientY});$('invitation-gate').addEventListener('pointerup',e=>{if(coverStartY-e.clientY>45)openInvitation()});
+    $('music-button').addEventListener('click',()=>{if(song.paused){song.play();$('music-icon').textContent='❚❚';$('music-button').setAttribute('aria-pressed','true')}else{song.pause();$('music-icon').textContent='♫';$('music-button').setAttribute('aria-pressed','false')}});
+    const closeLightbox=()=>{$('lightbox').classList.remove('open');document.body.style.overflow=''};
+    document.querySelectorAll('.photo img').forEach(img=>img.parentElement.addEventListener('click',()=>{$('lightbox-image').src=img.src;$('lightbox-image').alt=img.alt;$('lightbox').classList.add('open');document.body.style.overflow='hidden'}));
+    document.querySelector('.lightbox-close').addEventListener('click',closeLightbox);$('lightbox').addEventListener('click',e=>{if(e.target===$('lightbox'))closeLightbox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+  </script>
+</body>
+</html>

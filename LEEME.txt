@@ -1,0 +1,14 @@
+INVITACIÓN INTERACTIVA DE SANDRA Y DAVID
+
+1. Abre index.html para ver la invitación en el navegador.
+2. Para compartirla por WhatsApp como enlace, hay que publicar esta carpeta en un servicio de alojamiento web.
+3. La invitación admite nombres personalizados añadiendo ?invitado=Nombre al final del enlace.
+   Ejemplo: https://tu-enlace.es/?invitado=María
+4. El formulario prepara una confirmación y la envía por WhatsApp al 665 590 695.
+5. La portada utiliza la imagen optimizada del sobre S & D incluida en assets/portada. Puede abrirse
+   pulsando sobre ella o deslizando hacia arriba.
+6. La canción "Te Juro Que No Hay Un Segundo Que No Piense En Ti", de Antonio Orozco,
+   se carga desde el archivo MP3 incluido en assets/musica y comienza en el segundo 0 al pulsar
+   el sello. El botón flotante con la nota musical permite pausarla y reanudarla.
+
+El botón de Villa Mercedes busca en Google Maps la Finca Villa Mercedes de Argamasilla de Calatrava.
